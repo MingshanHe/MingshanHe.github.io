@@ -21,7 +21,8 @@ main:
   - title: "Internships"
     url: "/#-internships"
 
-  - title: "Poster"
-    children:
-      - title: "VM2026"
-        url: "/VM2026/"
+  # Re-enable once a page with permalink /VM2026/ exists in _pages/
+  # - title: "Poster"
+  #   children:
+  #     - title: "VM2026"
+  #       url: "/VM2026/"

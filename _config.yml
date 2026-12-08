@@ -8,14 +8,17 @@
 # Site Settings
 title                    : "Mingshan He"
 description              : "Robotic Researcher. Focusing on Robotic Hardware Design, Electrical Design, Control Algorithm and LLM & its application"
-repository               : "MingshanHe/mingshanhe.github.io"
+url                      : "https://mingshanhe.github.io"
+baseurl                  : "" # keep empty: this is a user site served from the domain root
+repository               : "MingshanHe/MingshanHe.github.io"
+google_scholar_stats     : false # set to true only after the google-scholar-stats branch (gs_data.json) exists
 google_scholar_stats_use_cdn : true
 
 # google analytics
 google_analytics_id      :  # get google_analytics_id from https://analytics.google.com/analytics/
 
 # SEO Related
-google_site_verification :  # get google_site_verification from https://search.google.com/search-console/about
+google_site_verification : "ph2yZSWAs9CMnIi7zOAmetBYFTUrayWBMuIWBiqmaPA" # get google_site_verification from https://search.google.com/search-console/about
 bing_site_verification   :  # get bing_site_verification from https://www.bing.com/webmasters/about
 baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.baidu.com/login/index?u=/site/index
 
@@ -43,7 +46,7 @@ author:
   instagram        :
   impactstory      : # e.g., "https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
-  linkedin         : "MINGSHAN HE"
+  linkedin         : # the part after linkedin.com/in/ in your profile URL, e.g. "mingshan-he-123456"
   dblp             :
   orcid            : "https://orcid.org/0000-0002-0369-5181"
   pinterest        :
@@ -136,7 +139,7 @@ sass:
 
 # Outputting
 permalink: /:categories/:title/
-timezone: Asia/Seoul # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+timezone: Asia/Tokyo # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 
 
 # Plugins
@@ -153,11 +156,3 @@ whitelist:
   - jekyll-gist
   - jekyll-feed
   - jemoji
-
-
-# HTML Compression
-# - http://jch.penibelst.de/
-compress_html:
-  clippings: all
-  ignore:
-    envs: development
