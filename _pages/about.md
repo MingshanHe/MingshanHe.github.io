@@ -36,8 +36,7 @@ My research interest includes Robotics Hardware Design, including mechanical, el
 *IEEE/SICE International Symposium on System Integration* ***(SII)***, *2027* (Accepted)
 
 [**Project Page**](https://mingshanhe.github.io/Kero-Agent/) \| [**Code**](https://github.com/MingshanHe/Kero-Agent)
-- An edge-native companion robot on the Rockchip RK3588 that combines local LLM inference, hierarchical long-term memory, and asynchronous reflection; dialogue and memory need no network connection.
-- Best 1B-class models reach about 75 ms time to first token and 15 tokens/s onboard; a 30-day memory stress test (72 simulated users, 103,680 probes) achieves Success@8 of 0.863.
+- An offline companion robot with an onboard LLM and long-term memory.
 
 </div>
 </div>
@@ -109,14 +108,10 @@ JaeRyeong Choi, **Mingshan He**, and Kyujin Cho
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Private Beta</div><img src='images/Publications/kero-app.jpg' alt="Kero research management app, Today page" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[Kero: A Research Management App for Researchers](https://mingshanhe.github.io/Kero-app/)
+[Kero: A Research Management App](https://mingshanhe.github.io/Kero-app/)
 
-*Desktop app for macOS and Windows, with an iPhone version*
-
-[**Website**](https://mingshanhe.github.io/Kero-app/)
-- Brings daily and weekly reports, a paper library and reader, Google Calendar and Gmail, project boards, submission tracking, reimbursements, and an AI assistant into one app.
-- Local-first: data is stored as plain files in a folder the user owns and syncs across devices through GitHub, OneDrive, or Dropbox.
-- Built with Tauri 2, React, and TypeScript.
+*macOS, Windows, and iPhone* \| [**Website**](https://mingshanhe.github.io/Kero-app/)
+- Reports, papers, calendar, mail, projects, and submissions in one local-first app.
 
 </div>
 </div>
